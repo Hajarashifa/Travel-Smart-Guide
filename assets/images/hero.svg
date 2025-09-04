@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#bfe7ff"/>
+      <stop offset="1" stop-color="#fde6c5"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a0e6c3"/>
+      <stop offset="1" stop-color="#9de9e2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#g1)"/>
+  <circle cx="1300" cy="160" r="80" fill="#fff7d1" opacity="0.9"/>
+  <path d="M0,700 C300,600 500,780 800,720 C1100,660 1300,760 1600,700 L1600,900 L0,900Z" fill="url(#g2)" opacity=".9"/>
+  <text x="70" y="140" font-family="Poppins, Arial" font-size="56" fill="#14323b" opacity=".8">Travel Smart Guide</text>
+</svg>
